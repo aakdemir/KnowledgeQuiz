@@ -1,0 +1,13 @@
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\config\AppConfig.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\KnowledgeChecker.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\KnowledgeCheckerApplication.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\logic\strategies\AdaptiveStrategy.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\logic\strategies\FixedStrategy.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\logic\strategies\QuestionSelectionStrategy.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\logic\strategies\RandomStrategy.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\logic\strategies\SequentialStrategy.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\model\KnowledgeBank.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\model\KnowledgeElement.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\model\KnowledgeElementDto.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\persistence\JsonPersistence.java
+D:\Projeler\Java Projeleri\knowledge-checker-task\src\main\java\com\epam\assessment\knowledge\persistence\KnowledgeBankPersistence.java
